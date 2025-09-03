@@ -60,10 +60,10 @@ public class Passaros {
     }
     //fazemos agora o toString para exibir os dados dos passaros no main
     public String toString() {
-        return "%n Ficha do passaro" +
-                "%n bico" + bico +
-                "%n pe" + pe +
-                "%ncores" + cores +
-                "%n imitarsons" + imitarsons;
+        return " Ficha do passaro" +
+                " bico " + bico +
+                " pe " + pe +
+                " cores " + cores +
+                " imitarsons " + imitarsons;
     }
 }

@@ -5,9 +5,6 @@ public class Main {
     public static void main(String[] args) {
         //aqui devemos importa o Scanner para deixar o usuario escrever
         Scanner sc = new Scanner(System.in);
-        //coloco o valor como null para prevencao de erros
-        Passaros ave = null;
-
 
         System.out.println("Sistema dos passaros");
 
@@ -38,6 +35,7 @@ public class Main {
                 System.out.println("digite apenas s ou n ");
             }
         }
-        
+        Passaros ave = new Passaros(bico, pe, imitarsons, cor);
+        System.out.println(ave);
     }
 }
